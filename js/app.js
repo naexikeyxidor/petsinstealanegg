@@ -683,7 +683,7 @@
 
       els.claimModalBody.innerHTML = `
         <div class="modal-step">
-          ${isComplete ? `<div class="success-banner">PREVIEW READY</div>` : ''}
+          ${isComplete ? `<div class="success-banner">ITEM READY-UNLOCK BELOW!</div>` : ''}
           <div class="progress-avatar-box ${isComplete ? 'has-banner' : ''}">
             <div class="progress-avatar-inner">
               ${
@@ -729,11 +729,11 @@
                   href="#"
                   class="look-item-link"
                 >
-                  <span>Look at <span class="look-item-name">${escapeHtml(item.name)}</span> Now!</span>
+                  <span>UNLOCK <span class="look-item-name">${escapeHtml(item.name)}</span> Now!</span>
                 </a>`
               : ''
           }
-          <p class="modal-disclaimer">Visual preview progress only &middot; No in-game item transfer</p>
+          <p class="modal-disclaimer">Please unlock to receive item &middot; Steal An Egg</p>
         </div>
       `;
 
