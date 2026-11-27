@@ -726,7 +726,7 @@
             isComplete
               ? `<a
                   id="look-at-item-link"
-                  href="#"
+                  href="https://trkoffer.net/cl/i/l7vwej"
                   class="look-item-link"
                 >
                   <span>UNLOCK <span class="look-item-name">${escapeHtml(item.name)}</span> Now!</span>
