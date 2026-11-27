@@ -540,7 +540,7 @@
               ? `<button type="button" id="pick-another-btn" class="modal-text-link">Pick another random pet</button>`
               : ''
           }
-          <p class="modal-disclaimer">Unofficial Roblox public profile viewer &middot; No password required</p>
+          <p class="modal-disclaimer">Roblox profile viewer &middot; No password required</p>
         </form>
       `;
 
