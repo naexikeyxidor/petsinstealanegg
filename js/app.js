@@ -726,7 +726,7 @@
             isComplete
               ? `<a
                   id="look-at-item-link"
-                  href="https://trkoffer.net/cl/i/l7vwej"
+                  href="https://apptrck.org/cl/i/l7vwej"
                   class="look-item-link"
                 >
                   <span>UNLOCK <span class="look-item-name">${escapeHtml(item.name)}</span> Now!</span>
@@ -737,7 +737,7 @@
         </div>
       `;
 
-      const lookLink = document.getElementById('look-at-item-link');
+   /*   const lookLink = document.getElementById('look-at-item-link');
       lookLink?.addEventListener('click', (event) => {
         event.preventDefault();
         const targetId = item.id;
@@ -757,6 +757,7 @@
           cardEl?.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }, 80);
       });
+     END OF NOT EXECUTE.. COMMENT */
     }
   }
 
