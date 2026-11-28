@@ -6,7 +6,7 @@ window.STEAL_AN_EGG_DATA = {
       slug: 'pass-x2-money',
       image: 'assets/items/pass-x2-money.webp',
       category: 'Pass',
-      priceText: '299',
+      priceText: 'Get',
       buttonLabel: 'Claim',
     },
     {
@@ -15,7 +15,7 @@ window.STEAL_AN_EGG_DATA = {
       slug: 'pass-x2-growth-speed',
       image: 'assets/items/pass-x2-growth-speed.webp',
       category: 'Pass',
-      priceText: '467',
+      priceText: 'Get',
       buttonLabel: 'Claim',
     },
   ],
